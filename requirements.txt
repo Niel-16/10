@@ -1,0 +1,7 @@
+streamlit>=1.50
+streamlit-option-menu
+pandas>=2.0
+numpy>=1.26
+plotly>=5.20
+scikit-learn==1.9.1
+joblib>=1.3
